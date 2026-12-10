@@ -1,6 +1,6 @@
 # Sistem Pengelolaan Nilai Mahasiswa
 
-Proyek UAS Pemrograman Web 2 menggunakan PHP dan OOP.
+UAS Pemrograman Web 2 Semester 3
 
 ## Deskripsi
 
